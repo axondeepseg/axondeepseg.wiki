@@ -1,8 +1,8 @@
 Welcome to the AxonDeepSeg wiki!
 
-# General organization
+## General organization
 
 
 
 
-# Programming rules
+## Programming rules
