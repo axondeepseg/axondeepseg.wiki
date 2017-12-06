@@ -1,9 +1,14 @@
 Welcome to the AxonDeepSeg wiki!
 
+## General guidelines
 
 * [Installation](https://github.com/neuropoly/axondeepseg/wiki/Installation)
+* [Guidelines for contribution](https://github.com/neuropoly/axondeepseg/wiki/Guidelines-for-contribution)
+* [Rules for commits and issues labelling (git)](https://github.com/neuropoly/axondeepseg/wiki/Rules-for-commits-and-issues-labelling-(git))
 
-## General organization
+
+
+## Organization
 
 * [Datasets](https://github.com/neuropoly/axondeepseg/wiki/Datasets)
 * [Models](https://github.com/neuropoly/axondeepseg/wiki/Models)
