@@ -1,7 +1,18 @@
 Welcome to the AxonDeepSeg wiki!
 
+
+* [Installation](https://github.com/neuropoly/axondeepseg/wiki/Installation)
+
 ## General organization
 
+* [Datasets](https://github.com/neuropoly/axondeepseg/wiki/Datasets)
+* [Models](https://github.com/neuropoly/axondeepseg/wiki/Models)
+
+## Software maintenance
+
+* [How to update the documentation (sphinx)](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-the-documentation-(sphinx))
+* [How to update axondeepseg wheel in PyPI](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-axondeepseg-wheel-in-PyPI)
+* [How to manage the Binder link](https://github.com/neuropoly/axondeepseg/wiki/How-to-manage-the-Binder-link)
 
 
 
