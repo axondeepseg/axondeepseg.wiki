@@ -7,7 +7,7 @@ pip install sphinx
 /axondeepseg/docs_source/source/documentation.rst
 /axondeepseg/docs_source/source/index.rst
 ```
-* When updated, build the html by calling the Makefile with 'html' target:
+* When updated, build the html by calling the Makefile with `html` target:
 ```
 cd /axondeepseg/docs_source
 make html
