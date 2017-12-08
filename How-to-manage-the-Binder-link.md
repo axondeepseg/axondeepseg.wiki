@@ -18,7 +18,7 @@
 ```
 pip install wheel
 python setup.py bdist_wheel --universal
-pip install dist/AxonDeepSeg-0.1-py2.py3-none-any.whl
+pip2 install dist/AxonDeepSeg-0.1-py2.py3-none-any.whl
 ```
 * If you modify the postBuild script, make sure you compile it as executable after:
 ```
