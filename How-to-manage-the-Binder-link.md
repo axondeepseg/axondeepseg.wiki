@@ -1,4 +1,4 @@
-## How to generate a new Binder link
+## To generate a new Binder link
 
 * Main link: https://mybinder.org/.
 
