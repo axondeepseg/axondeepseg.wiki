@@ -19,6 +19,8 @@ Welcome to the AxonDeepSeg wiki!
 * [How to update axondeepseg wheel in PyPI](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-axondeepseg-wheel-in-PyPI)
 * [How to manage the Binder link](https://github.com/neuropoly/axondeepseg/wiki/How-to-manage-the-Binder-link)
 
-
-
 ## Programming rules
+
+* [Coding rules](https://github.com/neuropoly/axondeepseg/wiki/Coding-rules)
+
+
