@@ -1,0 +1,1 @@
+* Follow the general coding guidelines: http://scikit-learn.org/stable/developers/index.html#git-repo
