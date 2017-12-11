@@ -25,3 +25,9 @@ INST:  - a modification in the installation/package creation of the toolbox
 * `priority:MEDIUM`.
 * `priority:HIGH`.
 
+## Solving an issue
+
+* NEVER solve an issue directly on Master (except for minor issues). Instead, open a Branch.
+* Fix the issue on your branch, and indicate issue number in the commit.
+* DO NOT close issue by yourself. Send an email to the project manager first. The issue will then be closed when changes are pushed to master.
+
