@@ -25,9 +25,10 @@ INST:  - a modification in the installation/package creation of the toolbox
 * `priority:MEDIUM`.
 * `priority:HIGH`.
 
-## Solving an issue
+## Branch and Pull requests
 
-* NEVER solve an issue directly on Master (except for minor issues). Instead, open a Branch.
-* Fix the issue on your branch, and indicate issue number in the commit.
-* DO NOT close issue by yourself. Send an email to the project manager first. The issue will then be closed when changes are pushed to master.
+* NEVER solve an issue directly on Master. Instead, open a Branch. The branch should be named: xy_issue# (x: first letter of first name, y: first letter of family name, #: issue number).
+* Solve the issue on your branch. Do regular merge from master to always be up-to-date.
+* When finished, do a Pull request.
+* The issue will be automatically closed once the PR is merged with master.
 
