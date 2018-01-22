@@ -1,6 +1,9 @@
 ## When you submit a package to PyPI
 
-* Create an account on PyPI (https://pypi.python.org/pypi) for a new project, or ask to be added as maintainer to the AxonDeepSeg PyPI package. --> SENTENCE IS NOT CLEAR. TO BE ABLE TO UPLOAD, WE NEED AN ACCOUNT, SO REMOVE THE "OR". ALSO, I CREATED AN ACCOUNT AND NOW, WHAT SHOULD I DO? PLEASE INDICATE CLEARLY WHAT TO DO, WHO TO ASK, ETC.
+* Create an account on PyPI (https://pypi.python.org/pypi) for a new project, or ask to be added as maintainer to the AxonDeepSeg PyPI package. --> 
+
+
+SENTENCE IS NOT CLEAR. TO BE ABLE TO UPLOAD, WE NEED AN ACCOUNT, SO REMOVE THE "OR". ALSO, I CREATED AN ACCOUNT AND NOW, WHAT SHOULD I DO? PLEASE INDICATE CLEARLY WHAT TO DO, WHO TO ASK, ETC.
 * Install twine to submit the package to PyPI:
 ```
 pip install twine
