@@ -16,7 +16,7 @@ Welcome to the AxonDeepSeg wiki!
 ## Software maintenance
 
 * [How to create a new release](https://github.com/neuropoly/axondeepseg/wiki/How-to-create-a-new-release)
-* [How to update the documentation](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-the-documentation-(sphinx))
+* [How to update the documentation](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-the-documentation)
 * [How to update axondeepseg wheel in PyPI](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-axondeepseg-wheel-in-PyPI)
 * [How to manage the Binder link](https://github.com/neuropoly/axondeepseg/wiki/How-to-manage-the-Binder-link)
 
