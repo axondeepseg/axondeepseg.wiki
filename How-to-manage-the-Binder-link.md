@@ -5,8 +5,17 @@
 ### Specify the following:
 
 * **GitHub repository:** put the URL of the github axondeepseg repository.
+```
+https://github.com/neuropoly/axondeepseg
+```
 * **Branch:** specify the branch for which you want to create a Binder link (should always be master).
+```
+master
+```
 * **Jupyter notebook path:** You can specify a relative path to a Jupyter notebook. The Binder will launch that notebook by default after finishing the compilation and building of the project. 
+```
+notebooks/getting_started.ipynb
+```
 
 ## To manage the current Binder link
 
@@ -18,7 +27,7 @@
 ```
 pip install wheel
 python setup.py bdist_wheel --universal
-pip2 install dist/AxonDeepSeg-0.1-py2.py3-none-any.whl
+pip install dist/AxonDeepSeg*.whl
 ```
 * If you modify the postBuild script, make sure you compile it as executable after:
 ```
