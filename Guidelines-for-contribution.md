@@ -18,15 +18,15 @@ Please use the following template to submit a bug report in the issues:
 
 ## Procedure to submit a pull request (PR) for new dev/features/implementations:
 
-* Create a new branch locally (from master) and give it a relevant name:
+* Create a new branch locally (from master) and give it a relevant name (make sure you have the last updated version of master before creating a new branch from it):
 ```
-git branch dev_relevant_name
-git checkout dev_relevant_name
+git branch dev_issue_XX
+git checkout dev_issue_XX
 ```
 * Implement/add the new feature on that branch and push remotely when you finish development:
 ```
-git push origin dev_relevant_name
+git push origin dev_issue_XX
 ```
-* Go to GitHub and create a new PR by selecting the new dev branch (dev_relevant_name -> master).
-* Describe the added feature, request reviewers, and submit PR.
-* When reviewers accept the PR, merge to master and delete the development branch.
+* Go to GitHub and create a new PR by selecting the new dev branch (dev_issue_XX -> master).
+* Describe the added feature, request reviewers (at least one needs to review and accept), and submit PR.
+* When at least one reviewer accepts the PR AND the Travis Continuous Integration system succeeds, you will be able to merge to master and delete the development branch.
