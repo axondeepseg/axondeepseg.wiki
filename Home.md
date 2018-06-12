@@ -1,4 +1,4 @@
-Welcome to the AxonDeepSeg wiki! You will find here documentation, guidelines, tips and tricks about *AxonDeepSeg*. This documentation is aimed at current and/or future developers of the *AxonDeepSeg* repository.
+Welcome to the _AxonDeepSeg_ wiki! You will find here documentation, guidelines, tips and tricks about *AxonDeepSeg*. This documentation is aimed at current and/or future developers of the *AxonDeepSeg* repository.
 
 ## General guidelines
 
