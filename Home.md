@@ -6,7 +6,7 @@ Welcome to the AxonDeepSeg wiki!
 * [Guidelines for contribution](https://github.com/neuropoly/axondeepseg/wiki/Guidelines-for-contribution)
 * [Rules for commits and issues labelling (git)](https://github.com/neuropoly/axondeepseg/wiki/Rules-for-commits-and-issues-labelling-(git))
 * [How to test (validate) new model](https://github.com/neuropoly/axondeepseg/wiki/How-to-test-(validate)-new-model)
-* [Training on rosenberg] (https://github.com/neuropoly/axondeepseg/wiki/Training-on-rosenberg)
+* [Training on rosenberg](https://github.com/neuropoly/axondeepseg/wiki/Training-on-rosenberg)
 
 
 ## Organization
