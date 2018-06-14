@@ -30,6 +30,6 @@ git push origin dev_issue_XX
 * Go to GitHub and **create a new PR** by selecting the new dev branch (dev_issue_XX -> master).
 * The **title of the PR** should be short (50 chars or less), should explicitly summarize the purpose of the PR, and should not include the issue number (do it in the PR description instead). See PR example [here](https://github.com/neuropoly/axondeepseg/pull/93).
 * **Describe** the added feature: ff the PR fixes some issues, please write it as follows: "Fixes #XXXX, Fixes #YYYY, Fixes ZZZZ". That syntax will automatically close the related issues upon merging. See PR example [here](https://github.com/neuropoly/axondeepseg/pull/93).
-* You can **add labels** that describe the category and type of the change. A change can have multiple types if it is appropriate but it can only have one category.
+* You can **add labels** that describe the type of the proposed PR (e.g. `bug`, `enhancement`, `duplicate`).
 * **Request reviewers** (at least one needs to review and accept) and **submit the PR**.
 * When at least one reviewer accepts the PR AND the Travis Continuous Integration system succeeds, you will be able to **merge to master** and delete the development branch.
