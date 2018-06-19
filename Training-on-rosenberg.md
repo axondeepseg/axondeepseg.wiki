@@ -3,6 +3,12 @@
 ssh your_username@rosenberg.neuro.polymtl.ca
 ```
 
+##  To install tensorflow with gpu support in rosenberg
+```
+pip install tensorflow-gpu==1.3.0
+```
+Note that you may need to uninstall the cpu tensorflow automatically installed with axondeepseg before installing the gpu version.
+
 ## Work with Jupyter notebooks on rosenberg
 Launch the jupyter notebook on rosenberg:
 ```
@@ -21,4 +27,14 @@ Note: if it asks for a password or token to connect (for security issues), confi
 jupyter notebook password
 ```
 Then, use that password to access the localhost on your station.
+
+##  To select a specific GPU on rosenberg (example to use GPU 0 here):
+```
+CUDA_VISIBLE_DEVICES=0 jupyter notebook --no-browser --port=8889
+```
+
+##  To check the status of GPUs in rosenberg
+```
+nvidia-smi
+```
 
