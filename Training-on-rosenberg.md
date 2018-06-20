@@ -53,14 +53,21 @@ nvidia-smi
 ```
 ## Other useful tips when working on rosenberg
 
-* Move a folder from your local station to rosenberg (e.g. copy training dataset to rosenberg):
+* Move a folder from your local station to rosenberg when you are in rosenberg (e.g. copy training dataset to rosenberg):
 ```
-TODO
+scp -r your_username@your_station.neuro.polymtl.ca:PATH_OF_FOLDER_IN_ROSENBERG /Users/alzaia/
+
 ```
 * Move a folder from rosenberg to your local station (e.g. copy trained model to your local station):
 ```
 TODO
 ```
+
+# copy model folder from coltrane to helios when you are in helios-----------------------------------------------------------------------
+
+scp -r alzaia@coltrane.neuro.polymtl.ca:/Users/alzaia/axondeepseg/models/mp_d4_c2_k3_p10-10-1 /axondeepseg/models/
+
+
 
 
 
