@@ -42,7 +42,7 @@ Then, use that password to access the localhost on your station.
 
 * Rosenberg has 8 GPUs. When you run a training, you may specify the GPU that you want to use (make sure you book that GPU in the computer resources calendar before). When you launch your jupyter notebook (see previous section), you have to specify the GPU at the same time by using the `CUDA_VISIBLE_DEVICES` variable. For example, to train on GPU 2, you can run the following line:
 ```
-CUDA_VISIBLE_DEVICES=0 jupyter notebook --no-browser --port=8889
+CUDA_VISIBLE_DEVICES=2 jupyter notebook --no-browser --port=8889
 ```
 
 ##  How to check the status of GPUs in rosenberg
