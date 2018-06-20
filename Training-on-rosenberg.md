@@ -1,40 +1,68 @@
-##  Connect to rosenberg
+This guideline shows how to train a model on GPU in **rosenberg**.
+
+##  How to connect to rosenberg
 ```
 ssh your_username@rosenberg.neuro.polymtl.ca
 ```
 
-##  To install tensorflow with gpu support in rosenberg
+##  How to install TensorFlow with GPU support in rosenberg
+
+* Note that the standard *AxonDeepSeg* installation only supports CPU use as most users do not have access to a GPU. You need to install a TensorFlow version that supports GPU in order to train in rosenberg.
+* You may need to uninstall the CPU TensorFlow that was automatically installed with the *AxonDeepSeg* package before installing the GPU version. You can use the `pip uninstall tensorflow` command to do that.
+* Run the following line to install the GPU version:
 ```
 pip install tensorflow-gpu==1.3.0
 ```
-Note that you may need to uninstall the cpu tensorflow automatically installed with axondeepseg before installing the gpu version.
 
-## Work with Jupyter notebooks on rosenberg
-Launch the jupyter notebook on rosenberg:
+
+## How to work with Jupyter notebooks on rosenberg
+
+* Rosenberg does not have a graphical interface, which means that Jupyter notebooks that you launch in rosenberg cannot be directly visualized. You will need to display them in your local station instead.
+
+* Launch a jupyter notebook on rosenberg:
 ```
-ipython notebook --no-browser --port=8889
+jupyter notebook --no-browser --port=8889
 ```
-On your local station, establish a ssh tunnel to display the rosenberg notebook on your station:
+* On your local station, establish an SSH tunnel to display the rosenberg notebook on your station:
 ```
 ssh -N -f -L localhost:8889:localhost:8889 your_username@rosenberg.neuro.polymtl.ca
 ```
-Then, on your station, paste the localhost link with the right port on a web server:
+* Then, on your station, paste the localhost link with the right port on a web server:
 ```
 http://localhost:8889/
 ```
-Note: if it asks for a password or token to connect (for security issues), configure a password on rosenberg by using the following command:
+* Note: if it asks for a password or token to connect (for security issues), configure a password on rosenberg by using the following command:
 ```
 jupyter notebook password
 ```
+* You can then relaunch the notebook and use that password to access it on the local station.
 Then, use that password to access the localhost on your station.
 
-##  To select a specific GPU on rosenberg (example to use GPU 0 here):
+##  How to select a specific GPU on rosenberg
+
+* Rosenberg has 8 GPUs. When you run a training, you may specify the GPU that you want to use (make sure you book that GPU in the computer resources calendar before). When you launch your jupyter notebook (see previous section), you have to specify the GPU at the same time by using the `CUDA_VISIBLE_DEVICES` variable. For example, to train on GPU 2, you can run the following line:
 ```
 CUDA_VISIBLE_DEVICES=0 jupyter notebook --no-browser --port=8889
 ```
 
-##  To check the status of GPUs in rosenberg
+##  How to check the status of GPUs in rosenberg
+
+* You can use the following command to check the status of the GPUs and make sure that you are using the right GPU:
 ```
 nvidia-smi
 ```
+## Other useful tips when working on rosenberg
+
+* Move a folder from your local station to rosenberg (e.g. copy training dataset to rosenberg):
+```
+TODO
+```
+* Move a folder from rosenberg to your local station (e.g. copy trained model to your local station):
+```
+TODO
+```
+
+
+
+
 
