@@ -21,6 +21,7 @@ Welcome to the _AxonDeepSeg_ wiki! You will find here documentation, guidelines,
 * [How to update axondeepseg wheel in PyPI](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-axondeepseg-wheel-in-PyPI)
 * [How to manage the Binder link](https://github.com/neuropoly/axondeepseg/wiki/How-to-manage-the-Binder-link)
 * [Tag a new version of the package](https://github.com/neuropoly/axondeepseg/wiki/Tag-a-new-version-of-the-package)
+* [Crash report with Sentry](https://github.com/neuropoly/axondeepseg/wiki/sentry)
 
 ## Programming rules
 
