@@ -18,6 +18,6 @@ python setup.py bdist_wheel --universal
 cd axondeepseg
 twine upload dist/*
 ```
-* **Verify that the submitted wheel is working as expected (test installation on a new virtual env.).**
+* **Verify that the submitted wheel is working as expected (test installation on a new virtual env.).** It may take several hours before the uploaded version is available for installation through `pip`. 
 * For more information, follow the instructions (https://packaging.python.org/tutorials/distributing-packages/).
 * **Note:** By submitting a wheel of your package to PyPI, users can directly download your package by using 'pip install'.
