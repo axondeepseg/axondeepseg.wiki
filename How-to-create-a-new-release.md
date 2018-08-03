@@ -1,7 +1,7 @@
 * Ensure that you've updated the changelogs in `CHANGELOG.MD` and `docs/source/documentation.rst.
 
 * Assign the new release version in `AxonDeepSeg/__init__.py`
-  * Note that you should only increment a release version when you are ready to push it to PyPI. Once pushed, a release version can never be reused again, even if deleted there. Make sure to only do small increments, as PyPI will always point to the largest number by default (e.g. X.33 > X.6).
+  * Note that you should only increment a release version when you are ready to push it to PyPI. Once uploaded, a release version [can never be reused again in PyPI](http://comments.gmane.org/gmane.comp.python.distutils.devel/22739), even if deleted on the website. Make sure to only do small increments, as PyPI will always point to the largest number by default (e.g. X.33 > X.6).
   * The first number in the X.X version should be used for substantially major changes in API, whereas the secondary numbering is to be used for minor fixes and added functionality.
   * If you are still under a development stage, or recently pushed a release, use `X.Xdev` syntax instead of `X.X`
 
