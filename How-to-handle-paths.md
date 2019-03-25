@@ -1,3 +1,6 @@
+# TL; DR
+Use [pathlib.Path](https://docs.python.org/3/library/pathlib.html).
+
 # Path Handling
 The old way to handle path is by using `os.path` from the `os` module. The problem is that path object are still string and it's a little bit cumbersome to deal with the different OS syntaxes for paths (Windows, Posix, etc.). To overcome those issues, we use the `pathlib` library. `pathlib` treats paths as object and will automatically adapt the path syntax to the OS on which the program is running.
 
@@ -18,5 +21,22 @@ Here's a quick article that compares bad, old, and better habits for handing pat
 
 To summarize, `pathlib` is easier because you don't need to care about which OS the code is going to run. It's prettier because it overload some operators ("/") so when you need less to declare variables. It's powerful because it implements a lot of methods to deal with path such as `resolve()`, `glob()`, `match()`, or also the `stem` attribute (for more details, read the official [documentation](https://docs.python.org/3/library/pathlib.html).
 
+## `pathlib` is not `os`
+`pathlib` covers most of the functionalities of `os.path` and even more, but `pathlib` is not `os`. For instance, there is no method to change the current directory or get the OS's name, we still need to use `os.chdir()` and `os.name`.
+   
+# Common operation for AxonDeepSeg
+Here's some code we used for AxonDeepSeg
+
+* `path = "/home/img.png"` is now `path = Path("/home") / "img.png"`
+* Get current file absolute path: `file_path = Path(__file__).resolve().parent`
+* Separate all elements of a path and return a list: `p = a_path.parts` (instead of `a_path.split(os.sep)`)
+* Convert Path object to string: `str(Path(“.”))`
+* List files and folders in a directory: `a_path.itertools()` or `a_path.rglob("*.py")`
+* Get extension : a_path.suffix, get filename without extension : `a_path.stem`
+* Regex: `a_path.match(“.png”)`
+* Test if the path is a directory and it exists: `a_path.is_dir()`
+* Delete a file: `path_to_a_file.unlink()`
+
+**NB:** To delete a directory tree we still need to use `shutil.rmtree(pathdir)`
 
 
