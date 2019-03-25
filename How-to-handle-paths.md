@@ -2,12 +2,14 @@
 Use [pathlib.Path](https://docs.python.org/3/library/pathlib.html).
 
 # Path Handling
-The old way to handle path is by using `os.path` from the `os` module. The problem is that path object are still string and it's a little bit cumbersome to deal with the different OS syntaxes for paths (Windows, Posix, etc.). To overcome those issues, we use the `pathlib` library. `pathlib` treats paths as object and will automatically adapt the path syntax to the OS on which the program is running.
+The old way to handle path is by using `os.path` from the `os` module. The problem is that path objects are still string objects and it's cumbersome to deal with the different OS syntaxes for paths (Windows, Posix, etc.) or extracting the file's name from the directory path. To overcome those issues, we use the `pathlib` library. 
+`pathlib` treats paths as objects and will automatically adapt the path syntax to the OS on which the program is running.
 
 # General Conventions
-Path is a very important concept when coding. We read, load, save, and log information, parameters, and results through files save on the current machine. Therefore, AxonDeepSeg needs to interact with the filesystem of the current machine. When coding or modifying AxonDeepSeg, paths variables should be easy to recognize because common errors, such as `FileNotFound`, `FileAlreadyExists`, and so on, can be solved by modifying a path variable. Therefore, we recommend that:
+Paths are a very important notion when coding. We read, load, save, and log information, parameters, and results through files that are stored or saved on the current machine. When coding or modifying AxonDeepSeg, paths variables should be easy to recognize because common errors such as: `FileNotFound`, `FileAlreadyExists`, and so on. Those runtime errors can be solved by modifying a path variable somewhere in the code. Therefore path should be easy to find with a search program.
+We recommend that:
 ***
-**Rule 1: path variables must have the word `path` within their name. For instance: `image_folder_path` or `path_to_model`.**
+**Rule: path variables must have the word `path` within their name. For instance: `image_folder_path` or `path_to_model`.**
 ***
 
 ## Absolute versus relative path
@@ -19,10 +21,10 @@ This might be handy when trying to understand `pathlib` methods.
 # Why `pathlib`?
 Here's a quick article that compares bad, old, and better habits for handing paths for python 3: [link here](https://medium.com/@ageitgey/python-3-quick-tip-the-easy-way-to-deal-with-file-paths-on-windows-mac-and-linux-11a072b58d5f).
 
-To summarize, `pathlib` is easier because you don't need to care about which OS the code is going to run. It's prettier because it overload some operators ("/") so when you need less to declare variables. It's powerful because it implements a lot of methods to deal with path such as `resolve()`, `glob()`, `match()`, or also the `stem` attribute (for more details, read the official [documentation](https://docs.python.org/3/library/pathlib.html).
+To summarize, `pathlib` is easier because you don't need to care about which OS on which AxonDeepSeg is going to run. It's prettier because it provides meaningful methods and overloads some operators (i.e., "/") and therefore your need less syntax to operate on paths. It's also powerful and direct, look at the `resolve()`, `glob()`, `match()` methods, or also the `stem` attribute (details provided in the official [documentation](https://docs.python.org/3/library/pathlib.html).
 
 ## `pathlib` is not `os`
-`pathlib` covers most of the functionalities of `os.path` and even more, but `pathlib` is not `os`. For instance, there is no method to change the current directory or get the OS's name, we still need to use `os.chdir()` and `os.name`.
+`pathlib` covers most of the functionalities of `os.path` and offers even more. Yet, `pathlib` is not `os`. For instance, there is no method to change the current directory or get the OS's name, we still need to use `os.chdir()` and `os.name`.
    
 # Common operation for AxonDeepSeg
 Here's some code we used for AxonDeepSeg
