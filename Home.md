@@ -27,5 +27,6 @@ Welcome to the _AxonDeepSeg_ wiki! You will find here documentation, guidelines,
 
 * [Coding rules](https://github.com/neuropoly/axondeepseg/wiki/Coding-rules)
 * [How to handle paths](https://github.com/neuropoly/axondeepseg/wiki/How-to-handle-paths)
+* [Visualizing and plotting data](https://github.com/neuropoly/axondeepseg/wiki/Visualizing-and-Plotting-Data)
 
 
