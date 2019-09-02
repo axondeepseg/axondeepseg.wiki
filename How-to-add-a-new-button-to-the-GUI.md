@@ -7,3 +7,4 @@ exemple_button.Bind(wx.EVT_BUTTON, self.on_exemple_button) # Link the button to 
 exemple_button.SetToolTip(wx.ToolTip("This is an exemple button")) # Add a tooltip to the button. This is optional.
 sizer_h.Add(exemple_button, flag=wx.SHAPED, proportion=1) # Add the button to the boxSizer
 ```
+* For more information, refer to the [wxPython documentation](https://wxpython.org/).
