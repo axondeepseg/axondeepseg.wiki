@@ -7,6 +7,6 @@ Note : These instructions were tested with the PyCharm IDE.
 * Locate the __main__.py file. This file can be ran to launch FSLeyes.
   * It is usually found in miniconda/envs/(your_environment_name)/lib/python3.6/site-packages/fsleyes
 * Open the __main__.py file you juste found in your IDE.
-* Run the __maint__.py file in debug mode.
+* Run the __main__.py file in debug mode.
 * Go to `Settings -> Ortho View -> ADScontrol`
 * If you try to use the plugin now, the execution should break at the breakpoints you added in the ads_plugin.py file.
