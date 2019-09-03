@@ -1,8 +1,8 @@
 Note : These instructions were tested with the PyCharm IDE.
 * Open your IDE and load your conda environment.
-* Once the ads_plugin has been loaded into FSLeyes, locate where the `ads_plugin.py` file is stored within the fsleyes configuration files. By default, these files are hidden from the graphical interface of your OS, but they can be accessed with a terminal.
-  * On Linux, the `ads_plugin.py` file is stored in `home/(username)/.config/fsleyes/plugins`
-  * (**Need confirmation**) On Mac, the `ads_plugin.py` file is stored `usr/.fleyes/plugins`
+* After you select the ads_plugin.py into FSLeyes, a copy is made under the config folder of FSLeyes. The location is as follows:
+  * OSX: '~/.fsleyes/plugins/ads_plugin.py'
+  * Linux: `~/.config/fsleyes/plugins`
 * Open the `ads_plugin.py` file you just found in your IDE. You can place breakpoints inside this file.
 * Locate the `__main__.py` file. This file can be ran to launch FSLeyes.
   * It is usually found in `miniconda/envs/(your_environment_name)/lib/python3.6/site-packages/fsleyes`
