@@ -1,7 +1,7 @@
 Note : These instructions were tested with the PyCharm IDE.
 * Open your IDE and load your conda environment.
 * After you select the ads_plugin.py into FSLeyes, a copy is made under the config folder of FSLeyes. The location is as follows:
-  * OSX: '~/.fsleyes/plugins/ads_plugin.py'
+  * OSX: `~/.fsleyes/plugins/ads_plugin.py`
   * Linux: `~/.config/fsleyes/plugins`
 * Open the `ads_plugin.py` file you just found in your IDE. You can place breakpoints inside this file.
 * Locate the `__main__.py` file. This file can be ran to launch FSLeyes.
