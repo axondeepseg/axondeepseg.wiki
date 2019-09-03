@@ -1,5 +1,7 @@
-* Open the `ads_plugin.py` file in a IDE or any text editor.
-* The buttons are declared and added to GUI in the `__init__` method. To add another button, you simply need to declare it, link a method that will be called once the button is pressed and add it to the boxSizer (`sizer_h`). 
+* Open the `ads_plugin.py` file:
+  * If you want to debug the adding/positioning of the buttons, edit the file which is copied under the fsleyes config folder (see above)
+  * Once you are happy with the buttons arrangement, overwrite the content of the file into the `ads_plugin.py` located in the ADS github repository.
+* The buttons are declared and added to the GUI in the `__init__` method. To add another button, you simply need to declare it, link a method that will be called once the button is pressed and add it to the boxSizer (`sizer_h`). 
 * Here is an example :
 ```
 exemple_button = wx.Button(self, label="Exemple button") # Declare the button
