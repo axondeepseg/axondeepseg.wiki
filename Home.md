@@ -20,6 +20,7 @@ Welcome to the _AxonDeepSeg_ wiki! You will find here documentation, guidelines,
 * [How to update the documentation](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-the-documentation)
 * [How to update axondeepseg wheel in PyPI](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-axondeepseg-wheel-in-PyPI)
 * [How to manage the Binder link](https://github.com/neuropoly/axondeepseg/wiki/How-to-manage-the-Binder-link)
+* [FSLeyes plugin](https://github.com/neuropoly/axondeepseg/wiki/fsleyes-plugin)
 * [Tag a new version of the package](https://github.com/neuropoly/axondeepseg/wiki/Tag-a-new-version-of-the-package)
 * [Crash report with Sentry](https://github.com/neuropoly/axondeepseg/wiki/sentry)
 
