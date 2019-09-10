@@ -1,0 +1,1 @@
+Everytime the file `ads_plugin.py` is updated, the `VERSION` variable needs to be changed, according to convention: MAJOR.MINOR.PATCH.
