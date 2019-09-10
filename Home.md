@@ -30,9 +30,4 @@ Welcome to the _AxonDeepSeg_ wiki! You will find here documentation, guidelines,
 * [How to handle paths](https://github.com/neuropoly/axondeepseg/wiki/How-to-handle-paths)
 * [Visualizing and plotting data](https://github.com/neuropoly/axondeepseg/wiki/Visualizing-and-Plotting-Data)
 
-## Plugin-related pages
-
-* [How to test the plugin script in debug mode](https://github.com/neuropoly/axondeepseg/wiki/How-to-test-the-plugin-script-in-debug-mode)
-* [How to add a new button to the GUI](https://github.com/neuropoly/axondeepseg/wiki/How-to-add-a-new-button-to-the-GUI)
-
 
