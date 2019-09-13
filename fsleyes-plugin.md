@@ -1,14 +1,38 @@
 ## How to test the plugin script in debug mode
-Note : These instructions were tested with the PyCharm IDE.
-* Open your IDE and load your conda environment.
-* After you select the ads_plugin.py into FSLeyes, a copy is made under the config folder of FSLeyes. The location is as follows:
-  * OSX: `~/.fsleyes/plugins/ads_plugin.py`
-  * Linux: `~/.config/fsleyes/plugins`
-* Open this `ads_plugin.py` file within your IDE. You can place breakpoints inside this file.
-* Open: `MINICONDA_PATH/envs/ENVIRONMENT_NAME(usually: ads_venv)/lib/python3.6/site-packages/fsleyes/__main__.py`
-* Run `__main__.py` in debug mode.
-* Go to `Settings -> Ortho View -> ADScontrol`
-* If you try to use the plugin now, the execution should break at the breakpoints you added in the `ads_plugin.py` file.
+
+**Requirements**
+* [PyCharm](https://www.jetbrains.com/pycharm/)
+
+**Instructions**
+* Clone AxonDeepSeg to a local directory and checkout your working branch.
+* Create a virtual environment and install all the required dependencies.
+  * **If you are using a Mac**, you will also need to install wxPython (using `pip`).
+* Open FSLeyes from the command line (within your virtual environment), and load the plugin (File -> Load plugin -> Select the ads_plugin.py file in your cloned repo).
+* Close FSLeyes.
+* Open PyCharm.
+* `Open` the cloned AxonDeepSeg folder.
+* Configure PyCharm to use your virtual environment in this project.
+  * `Pycharm` -> `Preferences` -> `Project: axondeepseg` -> `Project Interpreter`
+  * Click the cog symbol to the far right of the line for "Project Interpreter".
+  * Click `Add...`.
+  * Click the `Conda Environment` tab.
+  * Click `Existing environment`.
+  * Click `...` to the far right of the line for "Interpreter:".
+  * Browse to the bin/ folder of your conda environment. For example, in my case (MacOSX), it was located at `/Users/mathieuboudreau/anaconda3/envs/ads_fsl/bin`
+  * Select `python` in the list of files in this folder.
+    * **If you are using a Mac**, you will instead need to select `pythonw`. This is to use wxPython, which is needed because FSLeyes is a GUI software.
+  * Click `Ok`, `Ok`, then on the initial Preferences window click `Apply`, then `Ok.`
+* Open the FSLeyes `ads_plugin.py` file within your PyCharm.
+  * After you select the ads_plugin.py into FSLeyes, a copy is made under the config folder of FSLeyes. The location is as follows:
+    * OSX: `~/.fsleyes/plugins/ads_plugin.py`
+    * Linux: `~/.config/fsleyes/plugins`
+  * Note that because these are in hidden folders, you may need to find them on your operating system's native file browser and drag them into PyCharm, as PyCharm doesn't show hidden files and folders in its browser by default.
+* You can place breakpoints inside this file by clicking directly to the right of the line numbers (a red circle will appear).
+* Once you are ready to debug the plugin (i.e. after selecting breakpoints), open the file `CONDA_PATH/envs/ENVIRONMENT_NAME(i.e. ads_venv)/lib/python3.6/site-packages/fsleyes/__main__.py` inside PyCharm (either through the PyCharm browser or drag and dropping into it).
+* Run `__main__.py` in debug mode by right clicking the `__main__.py` tab, and selecting `Debug __main__.py`
+* In FSLeyes, go to `Settings -> Ortho View -> ADScontrol`.
+* If you try to use the plugin now, the execution should pause at the first break point you added in the `ads_plugin.py` file.
+* To go to the next break point, click the "Resume program" button (green button with a vertical line and a sideways triangle).
 
 ## How to add a new button to the GUI
 * Open the `ads_plugin.py` file:
