@@ -5,7 +5,7 @@ Model is saved in OSF storage under given directory
 1. For **SEM MODEL** : - 
 AxonDeepSeg/models/default_SEM_model_v1.zip
 
-2. For **TEM MODEL **: -
+2. For **TEM MODEL**: -
 AxonDeepSeg/models/default_TEM_model_v1.zip
 
 OSF Version ID - [Enter the Version ID of the updated models]
