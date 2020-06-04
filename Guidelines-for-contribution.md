@@ -18,16 +18,16 @@ Please use the following template to submit a bug report in the issues:
 
 ## Procedure to submit a pull request (PR) for new dev/features/implementations:
 
-* Create a new branch locally (from master) and give it a relevant name (make sure you have the last updated version of master before creating a new branch from it):
+* Create a new branch locally (from master) and give it a [relevant name](https://github.com/neuropoly/axondeepseg/wiki/Rules-for-commits-and-issues-labelling-(git)#branch-and-pull-requests) (make sure you have the last updated version of master before creating a new branch from it):
 ```
-git branch dev_issue_XX
-git checkout dev_issue_XX
+git branch name_of_your_branch
+git checkout name_of_your_branch
 ```
 * Implement/add the new feature on that branch and push remotely when you finish development:
 ```
-git push origin dev_issue_XX
+git push origin name_of_your_branch
 ```
-* Go to GitHub and **create a new PR** by selecting the new dev branch (dev_issue_XX -> master).
+* Go to GitHub and **create a new PR** by selecting the new branch (name_of_your_branch -> master).
 * The **title of the PR** should be short (50 chars or less), should explicitly summarize the purpose of the PR, and should not include the issue number (do it in the PR description instead). See PR example [here](https://github.com/neuropoly/axondeepseg/pull/93).
 * **Describe** the added feature: ff the PR fixes some issues, please write it as follows: "Fixes #XXXX, Fixes #YYYY, Fixes ZZZZ". That syntax will automatically close the related issues upon merging. See PR example [here](https://github.com/neuropoly/axondeepseg/pull/93).
 * Please add one (only one) [category label](https://github.com/neuropoly/axondeepseg/labels?utf8=%E2%9C%93&q=category) that best describe the proposed changes. You can also add other labels to help us assign reviewers.
