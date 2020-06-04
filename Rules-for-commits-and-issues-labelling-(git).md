@@ -27,7 +27,11 @@ INST:  - a modification in the installation/package creation of the toolbox
 
 ## Branch and Pull requests
 
-* NEVER solve an issue directly on Master. Instead, open a Branch. The branch should be named: xy_issue# (x: first letter of first name, y: first letter of family name, #: issue number).
+* NEVER solve an issue directly on Master. Instead, open a Branch. Prefix the branch name with a personal identifier and a forward slash; If the branch you're working on is in response to an issue, provide the issue number;
+Add some text that makes the branch name meaningful.
+* Examples:
+  * `maf88/fix-lossy-int8-conversion`
+  * `jca/1234-rewrite-segment_axon`
 * Solve the issue on your branch. Do regular merge from master to always be up-to-date.
 * When finished, do a Pull request.
 * The issue will be automatically closed once the PR is merged with master.
