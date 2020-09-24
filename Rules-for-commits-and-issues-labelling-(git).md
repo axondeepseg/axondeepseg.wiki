@@ -14,7 +14,7 @@ INST:  - a modification in the installation/package creation of the toolbox
 
 * `bug` if the change fixes a error in the code.
 * `feature` if the change introduces a new functionality to AxonDeepSeg.
-* `enhancement` if the change expands an existing functionality.
+* `enhancement` if the change expands an existing functionality or refactoring.
 * `documentation` if the change is documentation related to AxonDeepSeg.
 * `testing` if the change is test related to AxonDeepSeg.
 * `installation` if the change alters the installation of AxonDeepSeg.
