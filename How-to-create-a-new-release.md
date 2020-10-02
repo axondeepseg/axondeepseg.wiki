@@ -10,13 +10,13 @@
   changelog --repo-url neuropoly/axondeepseg
   ~~~
 - Assign the new release version in `AxonDeepSeg/__init__.py`
-  - The first number in the X.Y version should be used for substantially major changes in API, whereas the secondary numbering is to be used for minor fixes and added functionality.
+  - The first number in the X.Y.Z version should be used for substantially major changes in API, whereas the secondary numbering is to be used for minor fixes and added functionality.
 
 **Steps on Github**
 - On [GitHub/releases](https://github.com/neuropoly/axondeepseg/releases): create new release (new tag will be created automatically)
-  - Tag name: vX.Y
+  - Tag name: vX.Y.Z
   - Target: `master`
-  - Name of release: "AxonDeepSeg vX.Y"
+  - Name of release: "AxonDeepSeg vX.Y.Z"
   - Description: Copy/paste the following:
     ~~~
     [Release notes and Changelog](https://github.com/neuropoly/axondeepseg/blob/master/CHANGES.md)
