@@ -10,7 +10,10 @@
   changelog --repo-url neuropoly/axondeepseg
   ~~~
 - Assign the new release version in `AxonDeepSeg/__init__.py`
-  - The first number in the X.Y.Z version should be used for substantially major changes in API, whereas the secondary numbering is to be used for minor fixes and added functionality.
+  - The X.Y.Z version uses the following convention: MAJOR.MINOR.PATCH.
+    - MAJOR version when there are major incompatible API changes
+    - MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, or when there are alteration to Python's modules or data/binaries
+    - PATCH version when there are backwards-compatible bug fixes or enhancements, without alteration to Python's modules or data/binaries
 
 **Steps on Github**
 - On [GitHub/releases](https://github.com/neuropoly/axondeepseg/releases): create new release (new tag will be created automatically)
@@ -30,5 +33,11 @@
 - Go to ReadTheDocs page of AxonDeepSeg (http://readthedocs.org/projects/axondeepseg/) and verify that the newly built doc version pointed by ```stable``` (http://axondeepseg.readthedocs.io/en/stable/) renders the doc of the new tagged version.
 - Note that you must have permissions to change these ReadTheDocs settings – please contact one of the owners of this ReadTheDocs project to get permission; they are listed [here](https://readthedocs.org/projects/axondeepseg/).
 
+**Steps on PyPI**
+
+TODO
+
 **After release**
-- After releasing the new version, update (increment) the AxonDeepSeg package version in the [init.py file](https://github.com/neuropoly/axondeepseg/blob/master/AxonDeepSeg/__init__.py) to explicit that this is a development version. For instance, when version 3.4 is released, increment the version of the init.py to 3.5dev so the next changes of the master will be considered for the next version.
+
+TODO: confirm name of the dev version on master
+- After releasing the new version, update (increment) the AxonDeepSeg package version in the [init.py file](https://github.com/neuropoly/axondeepseg/blob/master/AxonDeepSeg/__init__.py) to explicit that this is a development version. For instance, when version 3.4.0 is released, increment the version of the init.py to dev so the next changes of the master will be considered for the next version.
