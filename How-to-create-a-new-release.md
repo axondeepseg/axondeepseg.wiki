@@ -35,7 +35,7 @@
 
 **Steps on PyPI**
 
-TODO
+See: [How to update axondeepseg wheel in PyPI](https://github.com/neuropoly/axondeepseg/wiki/How-to-update-axondeepseg-wheel-in-PyPI)
 
 **After release**
 
