@@ -22,7 +22,7 @@
   - Name of release: "AxonDeepSeg vX.Y.Z"
   - Description: Copy/paste the following:
     ~~~
-    [Release notes and Changelog](https://github.com/neuropoly/axondeepseg/blob/master/CHANGES.md)
+    [Release notes and Changelog](https://github.com/neuropoly/axondeepseg/blob/master/CHANGELOG.md)
     ~~~
 
 - Advertise new release:
