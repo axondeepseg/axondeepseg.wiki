@@ -14,5 +14,5 @@ Upload on OSF
 =============
 Add this README.txt file along with the model and zip the folder. 
 Model is saved in OSF under the models/ directory. Example:
-AxonDeepSeg/models/default_SEM_model_v1.zip
+AxonDeepSeg/models/default_SEM_model.zip
 ~~~
