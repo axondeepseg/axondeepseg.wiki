@@ -7,7 +7,7 @@ ssh your_username@bireli.neuro.polymtl.ca
 
 ##  How to install TensorFlow with GPU support in bireli
 
-* Note that the standard *AxonDeepSeg* installation only supports CPU use as most users do not have access to a GPU. You need to install a TensorFlow version that supports GPU in order to train in rosenberg.
+* Note that the standard *AxonDeepSeg* installation only supports CPU use as most users do not have access to a GPU. You need to install a TensorFlow version that supports GPU in order to train in bireli.
 * You may need to uninstall the CPU TensorFlow that was automatically installed with the *AxonDeepSeg* package before installing the GPU version. You can use the `pip uninstall tensorflow` command to do that.
 * Run the following line to install the GPU version:
 ```
@@ -59,7 +59,7 @@ scp -r your_username@your_station.neuro.polymtl.ca:SRC_FOLDER_PATH_IN_YOUR_STATI
 ```
 * Move a folder from bireli to your local station when you are in your local station (e.g. copy trained model to your local station):
 ```
-scp -r your_username@bireli.neuro.polymtl.ca:SRC_FOLDER_PATH_IN_ROSENBERG DEST_FOLDER_PATH_IN_YOUR_STATION
+scp -r your_username@bireli.neuro.polymtl.ca:SRC_FOLDER_PATH_IN_BIRELI DEST_FOLDER_PATH_IN_YOUR_STATION
 ```
 
 
