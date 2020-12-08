@@ -11,7 +11,7 @@ ssh your_username@bireli.neuro.polymtl.ca
 * You may need to uninstall the CPU TensorFlow that was automatically installed with the *AxonDeepSeg* package before installing the GPU version. You can use the `pip uninstall tensorflow` command to do that.
 * Run the following line to install the GPU version:
 ```
-pip install tensorflow-gpu==1.3.0
+pip install tensorflow-gpu==1.13.1
 ```
 
 
