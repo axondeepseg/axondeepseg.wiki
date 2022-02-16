@@ -1,4 +1,4 @@
-**Template for Readme.txt file can be found [here](https://github.com/neuropoly/axondeepseg/wiki/Template-for-Readme.txt)**
+**Template for Readme.txt file can be found [here](https://github.com/neuropoly/axondeepseg/wiki/Template-for-Readme-of-new-models)**
 
 # Instructions
 1. Upload the newly trained model files onto a new repository in organization https://github.com/axondeepseg/ (or submit PR to existing repository to update a model)
