@@ -5,9 +5,9 @@
 - Start off from latest master branch: `git checkout master; git pull`
 - Create and switch to temp branch: `git checkout -b jca/vX.Y.Z`
 - `git clean -xdf`: Gets rid of all the files that are not part of the git repos, incl. the ones in .gitignore (that's the "x" flag), so we get a "clean" build.
-- Update `CHANGES.md` using [changelog](https://github.com/neuropoly/changelog), by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
+- Update `CHANGES.md` using [NeuroPoly's changelog tool](https://github.com/neuropoly/changelog) (installed with `pip install changelog-neuropoly`), by running the following commands and then copy/pasting the content of the output file `changelogXXX.md`
   ~~~
-  changelog --repo-url neuropoly/axondeepseg
+  changelog neuropoly/axondeepseg
   ~~~
 - Assign the new release version in `AxonDeepSeg/__init__.py`
   - The X.Y.Z version uses the following convention: MAJOR.MINOR.PATCH.
