@@ -14,8 +14,10 @@
     - MAJOR version when there are major incompatible API changes
     - MINOR version when there are minor API changes or new functionality in a backwards-compatible manner, or when there are alteration to Python's modules or data/binaries
     - PATCH version when there are backwards-compatible bug fixes or enhancements, without alteration to Python's modules or data/binaries
+- Git commit and push the branch.
+- Create a PR and have it reviewed for merging into the master branch.
 
-**Steps on Github**
+**Steps on Github after the PR is merged**
 - On [GitHub/releases](https://github.com/neuropoly/axondeepseg/releases): create new release (new tag will be created automatically)
   - Tag name: vX.Y.Z
   - Target: `master`
