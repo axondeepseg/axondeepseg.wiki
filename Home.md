@@ -6,7 +6,7 @@ Welcome to the _AxonDeepSeg_ wiki! You will find here documentation, guidelines,
 * [Guidelines for contribution](https://github.com/neuropoly/axondeepseg/wiki/Guidelines-for-contribution)
 * [Rules for commits and issues labelling (git)](https://github.com/neuropoly/axondeepseg/wiki/Rules-for-commits-and-issues-labelling-(git))
 * [How to test (validate) new model](https://github.com/neuropoly/axondeepseg/wiki/How-to-test-(validate)-new-model)
-* [Training on bireli](https://github.com/neuropoly/axondeepseg/wiki/Training-on-bireli)
+* [Using ADS on GPU Clusters](https://github.com/neuropoly/axondeepseg/wiki/Using-ADS-on-GPU-Clusters)
 
 
 ## Organization
