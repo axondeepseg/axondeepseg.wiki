@@ -3,7 +3,6 @@
 ~~~
 
 # full_model_name
----
 ## Model overview
 (image of segmentation obtained from this model)
 
